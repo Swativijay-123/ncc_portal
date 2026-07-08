@@ -1,0 +1,37 @@
+.about{
+    color: blue;
+}
+.a{
+    color:brown
+}
+.b{
+    color:blueviolet
+}
+.c{
+    color:mediumorchid
+}
+
+.hed{
+    color: red;
+}
+.his{
+    color: green;
+}
+table {
+    border-collapse: collapse; 
+    width: 100%;               
+}
+
+
+tr:first-child th {
+    background-color: blue; 
+    color: white;             
+    padding: 12px 8px;         
+    font-weight: bold;
+}
+
+
+td {
+    padding: 10px 8px;
+    border-bottom: 1px solid #e0e0e0; 
+}
